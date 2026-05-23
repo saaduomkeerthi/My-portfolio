@@ -2,6 +2,7 @@ import { useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
 import { Mail, MessageSquare, MapPin } from 'lucide-react'
 import { FaGithub, FaLinkedinIn } from 'react-icons/fa'
+import { SiNetlify } from 'react-icons/si'
 import { personalInfo } from '../data/portfolioData'
 
 const contacts = [
@@ -34,6 +35,16 @@ const contacts = [
     cardBg: 'bg-blue-50 dark:bg-blue-900/10 border-blue-100 dark:border-blue-900/30 hover:border-blue-400 dark:hover:border-blue-600',
     external: true,
   },
+  {
+    label: 'Netlify',
+    value: 'saaduomkeerthi',
+    href: personalInfo.netlify,
+    sub: 'My deployments',
+    icon: <SiNetlify size={18} className="text-white" />,
+    iconBg: 'bg-teal-500',
+    cardBg: 'bg-teal-50 dark:bg-teal-900/10 border-teal-100 dark:border-teal-900/30 hover:border-teal-400 dark:hover:border-teal-600',
+    external: true,
+  },
 ]
 
 export default function Contact() {
@@ -57,7 +68,7 @@ export default function Contact() {
           <p className="section-subtitle">I'd love to connect with like-minded people — feel free to reach out anytime.</p>
         </motion.div>
 
-        <div className="grid sm:grid-cols-3 gap-5 max-w-3xl">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 max-w-4xl">
           {contacts.map((c, i) => (
             <motion.a
               key={c.label}

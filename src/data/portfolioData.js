@@ -6,6 +6,7 @@ export const personalInfo = {
   email: 'saaduomkeerthi@gmail.com',
   github: 'https://github.com/saaduomkeerthi',
   linkedin: 'https://www.linkedin.com/in/omkeerthi-saadu',
+  netlify: 'https://app.netlify.com/teams/saaduomkeerthi/overview',
   location: 'Bengaluru, Karnataka, India',
 }
 

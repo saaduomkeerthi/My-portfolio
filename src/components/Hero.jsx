@@ -3,6 +3,7 @@ import { motion } from 'framer-motion'
 import { Link } from 'react-scroll'
 import { Mail, ArrowDown } from 'lucide-react'
 import { FaGithub, FaLinkedinIn } from 'react-icons/fa'
+import { SiNetlify } from 'react-icons/si'
 import { personalInfo, techStack } from '../data/portfolioData'
 
 const TYPING_LINES = [
@@ -133,6 +134,14 @@ export default function Hero() {
                 className="w-10 h-10 flex items-center justify-center rounded-xl border border-gray-200 dark:border-[#30363d] text-gray-600 dark:text-gray-400 hover:text-indigo-500 dark:hover:text-indigo-400 hover:border-indigo-300 dark:hover:border-indigo-700 transition-all duration-200 hover:-translate-y-0.5"
               >
                 <Mail size={18} />
+              </a>
+              <a
+                href={personalInfo.netlify}
+                target="_blank"
+                rel="noreferrer"
+                className="w-10 h-10 flex items-center justify-center rounded-xl border border-gray-200 dark:border-[#30363d] text-gray-600 dark:text-gray-400 hover:text-teal-500 dark:hover:text-teal-400 hover:border-teal-300 dark:hover:border-teal-700 transition-all duration-200 hover:-translate-y-0.5"
+              >
+                <SiNetlify size={16} />
               </a>
             </motion.div>
           </motion.div>
